@@ -16,12 +16,24 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        brand:
+          "rounded-full bg-gold text-cream-soft font-medium tracking-wide shadow-soft hover:bg-brown hover:shadow-lift transition-all duration-300",
+        brandOutline:
+          "rounded-full border border-brown/30 bg-transparent text-brown font-medium tracking-wide hover:bg-brown hover:text-cream transition-all duration-300",
+        cream:
+          "rounded-full bg-cream text-brown font-medium tracking-wide hover:bg-gold hover:text-cream-soft transition-all duration-300",
+        creamOutline:
+          "rounded-full border border-cream/40 bg-transparent text-cream font-medium tracking-wide hover:bg-cream hover:text-brown transition-all duration-300",
+        whatsapp:
+          "rounded-full bg-whatsapp text-whatsapp-foreground font-medium tracking-wide shadow-soft hover:brightness-95 hover:shadow-lift transition-all duration-300",
       },
       size: {
         default: "h-9 px-4 py-2",
         sm: "h-8 rounded-md px-3 text-xs",
         lg: "h-10 rounded-md px-8",
         icon: "h-9 w-9",
+        pill: "h-11 px-6 text-sm",
+        pillLg: "h-12 px-8 text-[0.95rem]",
       },
     },
     defaultVariants: {
