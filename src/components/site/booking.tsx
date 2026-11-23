@@ -124,7 +124,7 @@ export function BookingProvider({ children }: { children: ReactNode }) {
   );
 }
 
-function Field({ label, error, children }: { label: string; error?: string; children: ReactNode }) {
+function Field({ label, error, children }: { label: string; error?: string | undefined; children: ReactNode }) {
   return (
     <label className={cn("block")}>
       <span className={labelClass}>{label}</span>
@@ -144,7 +144,7 @@ export function BookTrialButton({
   className?: string;
   variant?: "brand" | "cream" | "brandOutline" | "creamOutline";
   size?: "pill" | "pillLg";
-  classType?: string;
+  classType?: string | undefined;
   label?: string;
 }) {
   const { openBooking } = useBooking();
